@@ -178,6 +178,9 @@ Planned next:
 
 ## Team
 
-Four-person course project (EC3152) at IIIT Manipur, 2026, including **Sudagani Sai Ayush**. [GitHub](https://github.com/aayushsudagani) | [LinkedIn](https://www.linkedin.com/in/aayush-sudagani-a1251b368)
+Course project (EC3152) at IIIT Manipur, 2026, by:
 
-<!-- Add your teammates' names here, with their permission. -->
+- Chaitna
+- Sudagani Sai Ayush ([GitHub](https://github.com/aayushsudagani) | [LinkedIn](https://www.linkedin.com/in/aayush-sudagani-a1251b368))
+- Joshitha
+- Swathi
