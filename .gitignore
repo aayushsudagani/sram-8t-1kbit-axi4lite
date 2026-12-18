@@ -1,0 +1,7 @@
+.DS_Store
+*.vcd
+*.vvp
+*.jou
+*.log
+.Xil/
+xsim.dir/
